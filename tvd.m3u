@@ -1,0 +1,187 @@
+#EXTM3U x-tvg-url="https://myepg.org/EPG/Zhejiang_Unicast.xml.gz"
+#EXTINF:-1 tvg-id="CCTV1综合高清" tvg-name="CCTV1综合高清" tvg-logo="https://myepg.org/Logo/CCTV1.png" group-title="央视",CCTV-1 综合
+rtsp://115.233.41.137/PLTV/88888913/224/3221228078/10000100000000060000000002460690_0.smil
+#EXTINF:-1 tvg-id="CCTV2财经高清" tvg-name="CCTV2财经高清" tvg-logo="https://myepg.org/Logo/CCTV2.png" group-title="央视",CCTV-2 财经
+rtsp://115.233.41.137/PLTV/88888913/224/3221228083/10000100000000060000000002633372_0.smil
+#EXTINF:-1 tvg-id="CCTV3综艺高清" tvg-name="CCTV3综艺高清" tvg-logo="https://myepg.org/Logo/CCTV3.png" group-title="央视",CCTV-3 综艺
+rtsp://115.233.41.137/PLTV/88888913/224/3221229136/10000100000000060000000005809121_0.smil
+#EXTINF:-1 tvg-id="CCTV4中文国际高清" tvg-name="CCTV4中文国际高清" tvg-logo="https://myepg.org/Logo/CCTV4.png" group-title="央视",CCTV-4 中文国际
+rtsp://115.233.41.137/PLTV/88888913/224/3221229474/139134403.smil
+#EXTINF:-1 tvg-id="CCTV5体育" tvg-name="CCTV5体育" tvg-logo="https://myepg.org/Logo/CCTV5.png" group-title="央视",CCTV-5 体育
+rtsp://115.233.41.137/PLTV/88888913/224/3221229114/10000100000000060000000005809143_0.smil
+#EXTINF:-1 tvg-id="CCTV5+体育赛事" tvg-name="CCTV5+体育赛事" tvg-logo="https://myepg.org/Logo/CCTV5%2B.png" group-title="央视",CCTV-5+ 体育赛事
+rtsp://115.233.41.137/PLTV/88888913/224/3221229201/52583204.smil
+#EXTINF:-1 tvg-id="CCTV6电影高清" tvg-name="CCTV6电影高清" tvg-logo="https://myepg.org/Logo/CCTV6.png" group-title="央视",CCTV-6 电影
+rtsp://115.233.41.137/PLTV/88888913/224/3221229161/10000100000000060000000005809142_0.smil
+#EXTINF:-1 tvg-id="CCTV7国防军事高清" tvg-name="CCTV7国防军事高清" tvg-logo="https://myepg.org/Logo/CCTV7.png" group-title="央视",CCTV-7 国防军事
+rtsp://115.233.41.137/PLTV/88888913/224/3221228093/10000100000000060000000002633385_0.smil
+#EXTINF:-1 tvg-id="CCTV8电视剧高清" tvg-name="CCTV8电视剧高清" tvg-logo="https://myepg.org/Logo/CCTV8.png" group-title="央视",CCTV-8 电视剧
+rtsp://115.233.41.137/PLTV/88888913/224/3221229157/10000100000000060000000005809141_0.smil
+#EXTINF:-1 tvg-id="CCTV9纪录高清" tvg-name="CCTV9纪录高清" tvg-logo="https://myepg.org/Logo/CCTV9.png" group-title="央视",CCTV-9 纪录
+rtsp://115.233.41.137/PLTV/88888913/224/3221228112/10000100000000060000000002633384_0.smil
+#EXTINF:-1 tvg-id="CCTV10科教高清" tvg-name="CCTV10科教高清" tvg-logo="https://myepg.org/Logo/CCTV10.png" group-title="央视",CCTV-10 科教
+rtsp://115.233.41.137/PLTV/88888913/224/3221228131/10000100000000060000000002633383_0.smil
+#EXTINF:-1 tvg-id="CCTV11戏曲" tvg-name="CCTV11戏曲" tvg-logo="https://myepg.org/Logo/CCTV11.png" group-title="央视",CCTV-11 戏曲
+rtsp://115.233.41.137/PLTV/88888913/224/3221227777/10000100000000060000000000304164_0.smil
+#EXTINF:-1 tvg-id="CCTV12社会与法高清" tvg-name="CCTV12社会与法高清" tvg-logo="https://myepg.org/Logo/CCTV12.png" group-title="央视",CCTV-12 社会与法
+rtsp://115.233.41.137/PLTV/88888913/224/3221228130/10000100000000060000000002633382_0.smil
+#EXTINF:-1 tvg-id="CCTV13新闻高清" tvg-name="CCTV13新闻高清" tvg-logo="https://myepg.org/Logo/CCTV13.png" group-title="央视",CCTV-13 新闻
+rtsp://115.233.41.137/PLTV/88888913/224/3221229154/52628615.smil
+#EXTINF:-1 tvg-id="CCTV14少儿高清" tvg-name="CCTV14少儿高清" tvg-logo="https://myepg.org/Logo/CCTV14.png" group-title="央视",CCTV-14 少儿
+rtsp://115.233.41.137/PLTV/88888913/224/3221228088/10000100000000060000000002633381_0.smil
+#EXTINF:-1 tvg-id="CCTV15音乐" tvg-name="CCTV15音乐" tvg-logo="https://myepg.org/Logo/CCTV15.png" group-title="央视",CCTV-15 音乐
+rtsp://115.233.41.137/PLTV/88888913/224/3221227993/10000100000000060000000000794054_0.smil
+#EXTINF:-1 tvg-id="CCTV16奥林匹克" tvg-name="CCTV16奥林匹克" tvg-logo="https://myepg.org/Logo/CCTV16.png" group-title="央视",CCTV-16 奥林匹克
+rtsp://115.233.41.137/PLTV/88888913/224/3221229307/70526246.smil
+#EXTINF:-1 tvg-id="CCTV17农业农村" tvg-name="CCTV17农业农村" tvg-logo="https://myepg.org/Logo/CCTV17.png" group-title="央视",CCTV-17 农业农村
+rtsp://115.233.41.137/PLTV/88888913/224/3221229176/54864243.smil
+#EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" tvg-logo="https://myepg.org/Logo/CCTV-4K.png" group-title="4K超高清",CCTV 4K
+rtsp://115.233.41.137/PLTV/88888913/224/3221229486/156724272.smil
+#EXTINF:-1 tvg-id="CCTV16奥林匹克" tvg-name="CCTV16奥林匹克" tvg-logo="https://myepg.org/Logo/CCTV16.png" group-title="4K超高清",CCTV-16 奥林匹克 4K
+rtsp://115.233.41.137/PLTV/88888913/224/3221229331/74036079.smil
+#EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" tvg-logo="https://myepg.org/Logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" group-title="4K超高清",北京卫视 4K
+rtsp://115.233.41.137/PLTV/88888913/224/3221229453/128124469.smil
+#EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" tvg-logo="https://myepg.org/Logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" group-title="4K超高清",广东卫视 4K
+rtsp://115.233.41.137/PLTV/88888913/224/3221229456/131699760.smil
+#EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="https://myepg.org/Logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" group-title="4K超高清",深圳卫视 4K
+rtsp://115.233.41.137/PLTV/88888913/224/3221229455/131699790.smil
+#EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视4K" tvg-logo="https://myepg.org/Logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="4K超高清",浙江卫视 4K
+rtsp://115.233.41.137/PLTV/88888913/224/3221229473/136086103.smil
+#EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视4K" tvg-logo="https://myepg.org/Logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="4K超高清",东方卫视 4K
+rtsp://115.233.41.137/PLTV/88888913/224/3221229460/136083232.smil
+#EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" tvg-logo="https://myepg.org/Logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="4K超高清",湖南卫视 4K
+rtsp://115.233.41.137/PLTV/88888913/224/3221229464/136083240.smil
+#EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" tvg-logo="https://myepg.org/Logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="4K超高清",江苏卫视 4K
+rtsp://115.233.41.137/PLTV/88888913/224/3221229468/136083267.smil
+#EXTINF:-1 tvg-id="四川卫视4K" tvg-name="四川卫视4K" tvg-logo="https://myepg.org/Logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="4K超高清",四川卫视 4K
+rtsp://115.233.41.137/PLTV/88888913/224/3221229470/136083195.smil
+#EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="https://myepg.org/Logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="4K超高清",山东卫视 4K
+rtsp://115.233.41.137/PLTV/88888913/224/3221229467/136083251.smil
+#EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" tvg-logo="https://myepg.org/Logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%864K.png" group-title="4K超高清",贵州卫视 4K
+rtsp://115.233.41.137/PLTV/88888913/224/3221229478/157827709.smil
+#EXTINF:-1 tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" tvg-logo="https://myepg.org/Logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%864K.png" group-title="4K超高清",辽宁卫视 4K
+rtsp://115.233.41.137/PLTV/88888913/224/3221229481/157827766.smil
+#EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" tvg-logo="https://myepg.org/Logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%864K.png" group-title="4K超高清",重庆卫视 4K
+rtsp://115.233.41.137/PLTV/88888913/224/3221229492/157827807.smil
+#EXTINF:-1 tvg-id="天津卫视4K" tvg-name="天津卫视4K" tvg-logo="https://myepg.org/Logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%864K.png" group-title="4K超高清",天津卫视 4K
+rtsp://115.233.41.137/PLTV/88888913/224/3221229503/157827821.smil
+#EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" tvg-logo="https://myepg.org/Logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%864K.png" group-title="4K超高清",江西卫视 4K
+rtsp://115.233.41.137/PLTV/88888913/224/3221229489/157827853.smil
+#EXTINF:-1 tvg-id="浙江卫视高清" tvg-name="浙江卫视高清" tvg-logo="https://myepg.org/Logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="卫视",浙江卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221228012/10000100000000060000000000794032_0.smil
+#EXTINF:-1 tvg-id="湖南卫视高清" tvg-name="湖南卫视高清" tvg-logo="https://myepg.org/Logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视",湖南卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221227983/10000100000000060000000000794037_0.smil
+#EXTINF:-1 tvg-id="江苏卫视高清" tvg-name="江苏卫视高清" tvg-logo="https://myepg.org/Logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视",江苏卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221228067/10000100000000060000000001063212_0.smil
+#EXTINF:-1 tvg-id="东方卫视高清" tvg-name="东方卫视高清" tvg-logo="https://myepg.org/Logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="卫视",东方卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221228140/10000100000000060000000002670196_0.smil
+#EXTINF:-1 tvg-id="北京卫视高清" tvg-name="北京卫视高清" tvg-logo="https://myepg.org/Logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="卫视",北京卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221228080/10000100000000060000000001063209_0.smil
+#EXTINF:-1 tvg-id="广东卫视高清" tvg-name="广东卫视高清" tvg-logo="https://myepg.org/Logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="卫视",广东卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221228011/10000100000000060000000000794034_0.smil
+#EXTINF:-1 tvg-id="深圳卫视高清" tvg-name="深圳卫视高清" tvg-logo="https://myepg.org/Logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="卫视",深圳卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221227988/10000100000000060000000000794038_0.smil
+#EXTINF:-1 tvg-id="天津卫视高清" tvg-name="天津卫视高清" tvg-logo="https://myepg.org/Logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="卫视",天津卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221228016/10000100000000060000000000794035_0.smil
+#EXTINF:-1 tvg-id="山东卫视高清" tvg-name="山东卫视高清" tvg-logo="https://myepg.org/Logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="卫视",山东卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221227978/10000100000000060000000000794036_0.smil
+#EXTINF:-1 tvg-id="四川卫视高清" tvg-name="四川卫视高清" tvg-logo="https://myepg.org/Logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="卫视",四川卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221229046/10000100000000060000000004835838_0.smil
+#EXTINF:-1 tvg-id="河北卫视高清" tvg-name="河北卫视高清" tvg-logo="https://myepg.org/Logo/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="卫视",河北卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221229050/10000100000000060000000004836297_0.smil
+#EXTINF:-1 tvg-id="辽宁卫视高清" tvg-name="辽宁卫视高清" tvg-logo="https://myepg.org/Logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="卫视",辽宁卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221229042/10000100000000060000000004835836_0.smil
+#EXTINF:-1 tvg-id="贵州卫视高清" tvg-name="贵州卫视高清" tvg-logo="https://myepg.org/Logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="卫视",贵州卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221229044/10000100000000060000000004835835_0.smil
+#EXTINF:-1 tvg-id="重庆卫视高清" tvg-name="重庆卫视高清" tvg-logo="https://myepg.org/Logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="卫视",重庆卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221229061/10000100000000060000000004835834_0.smil
+#EXTINF:-1 tvg-id="河南卫视高清" tvg-name="河南卫视高清" tvg-logo="https://myepg.org/Logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视",河南卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221229057/10000100000000060000000004835833_0.smil
+#EXTINF:-1 tvg-id="江西卫视高清" tvg-name="江西卫视高清" tvg-logo="https://myepg.org/Logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="卫视",江西卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221229127/10000100000000060000000004835832_0.smil
+#EXTINF:-1 tvg-id="东南卫视高清" tvg-name="东南卫视高清" tvg-logo="https://myepg.org/Logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视",东南卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221229040/10000100000000060000000004835831_0.smil
+#EXTINF:-1 tvg-id="安徽卫视高清" tvg-name="安徽卫视高清" tvg-logo="https://myepg.org/Logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="卫视",安徽卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221228120/10000100000000060000000002242150_0.smil
+#EXTINF:-1 tvg-id="湖北卫视高清" tvg-name="湖北卫视高清" tvg-logo="https://myepg.org/Logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="卫视",湖北卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221228102/10000100000000060000000002242149_0.smil
+#EXTINF:-1 tvg-id="黑龙江卫视高清" tvg-name="黑龙江卫视高清" tvg-logo="https://myepg.org/Logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="卫视",黑龙江卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221228068/10000100000000060000000002242148_0.smil
+#EXTINF:-1 tvg-id="西藏卫视高清" tvg-name="西藏卫视高清" tvg-logo="https://myepg.org/Logo/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视",西藏卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221229457/134307492.smil
+#EXTINF:-1 tvg-id="兵团卫视高清" tvg-name="兵团卫视高清" tvg-logo="https://myepg.org/Logo/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="卫视",兵团卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221229461/134307530.smil
+#EXTINF:-1 tvg-id="宁夏卫视高清" tvg-name="宁夏卫视高清" tvg-logo="https://myepg.org/Logo/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视",宁夏卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221229462/134307486.smil
+#EXTINF:-1 tvg-id="新疆卫视高清" tvg-name="新疆卫视高清" tvg-logo="https://myepg.org/Logo/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="卫视",新疆卫视
+rtsp://115.233.41.137/PLTV/88888913/224/3221229459/134307257.smil
+#EXTINF:-1 tvg-id="凤凰中文高清" tvg-name="凤凰中文高清" tvg-logo="https://myepg.org/Logo/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png" group-title="卫视",凤凰中文
+rtsp://115.233.41.137/PLTV/88888913/224/3221229422/110077577.smil
+#EXTINF:-1 tvg-id="凤凰资讯高清" tvg-name="凤凰资讯高清" tvg-logo="https://myepg.org/Logo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png" group-title="卫视",凤凰资讯
+rtsp://115.233.41.137/PLTV/88888913/224/3221229423/110077527.smil
+#EXTINF:-1 tvg-id="浙江钱江都市高清" tvg-name="浙江钱江都市高清" tvg-logo="https://myepg.org/Logo/%E9%92%B1%E6%B1%9F%E9%A2%91%E9%81%93.png" group-title="浙江地方",浙江钱江都市
+rtsp://115.233.41.137/PLTV/88888913/224/3221229041/10000100000000060000000004799139_0.smil
+#EXTINF:-1 tvg-id="浙江经济生活高清" tvg-name="浙江经济生活高清" tvg-logo="https://myepg.org/Logo/%E6%B5%99%E6%B1%9F%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="浙江地方",浙江经济生活
+rtsp://115.233.41.137/PLTV/88888913/224/3221229115/10000100000000060000000004799165_0.smil
+#EXTINF:-1 tvg-id="浙江教科影视高清" tvg-name="浙江教科影视高清" tvg-logo="https://myepg.org/Logo/%E6%B5%99%E6%B1%9F%E6%95%99%E7%A7%91%E5%BD%B1%E8%A7%86.png" group-title="浙江地方",浙江教科影视
+rtsp://115.233.41.137/PLTV/88888913/224/3221229111/10000100000000060000000004799164_0.smil
+#EXTINF:-1 tvg-id="浙江民生休闲高清" tvg-name="浙江民生休闲高清" tvg-logo="https://myepg.org/Logo/%E6%B5%99%E6%B1%9F%E6%B0%91%E7%94%9F%E4%BC%91%E9%97%B2.png" group-title="浙江地方",浙江民生休闲
+rtsp://115.233.41.137/PLTV/88888913/224/3221229045/10000100000000060000000004799162_0.smil
+#EXTINF:-1 tvg-id="浙江公共新闻高清" tvg-name="浙江公共新闻高清" tvg-logo="https://myepg.org/Logo/%E6%B5%99%E6%B1%9F%E5%85%AC%E5%85%B1%E6%96%B0%E9%97%BB.png" group-title="浙江地方",浙江公共新闻
+rtsp://115.233.41.137/PLTV/88888913/224/3221229034/10000100000000060000000004799161_0.smil
+#EXTINF:-1 tvg-id="浙江少儿高清" tvg-name="浙江少儿高清" tvg-logo="https://myepg.org/Logo/%E6%B5%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="浙江地方",浙江少儿
+rtsp://115.233.41.137/PLTV/88888913/224/3221229030/10000100000000060000000004799160_0.smil
+#EXTINF:-1 tvg-id="之江纪录高清" tvg-name="之江纪录高清" tvg-logo="https://myepg.org/Logo/%E4%B9%8B%E6%B1%9F%E7%BA%AA%E5%BD%95.png" group-title="浙江地方",之江纪录
+rtsp://115.233.41.137/PLTV/88888913/224/3221229409/92749537.smil
+#EXTINF:-1 tvg-id="杭州1综合高清" tvg-name="杭州1综合高清" tvg-logo="https://myepg.org/Logo/%E6%9D%AD%E5%B7%9E%E7%BB%BC%E5%90%88.png" group-title="浙江城市",杭州综合
+rtsp://115.233.41.137/PLTV/88888913/224/3221229189/52579603.smil
+#EXTINF:-1 tvg-id="杭州2明珠高清" tvg-name="杭州2明珠高清" tvg-logo="https://myepg.org/Logo/%E6%9D%AD%E5%B7%9E%E6%98%8E%E7%8F%A0.png" group-title="浙江城市",杭州明珠
+rtsp://115.233.41.137/PLTV/88888913/224/3221229152/52579496.smil
+#EXTINF:-1 tvg-id="杭州3生活高清" tvg-name="杭州3生活高清" tvg-logo="https://myepg.org/Logo/%E6%9D%AD%E5%B7%9E%E7%94%9F%E6%B4%BB.png" group-title="浙江城市",杭州生活
+rtsp://115.233.41.137/PLTV/88888913/224/3221229156/52579500.smil
+#EXTINF:-1 tvg-id="杭州4影视高清" tvg-name="杭州4影视高清" tvg-logo="https://myepg.org/Logo/%E6%9D%AD%E5%B7%9E%E5%BD%B1%E8%A7%86.png" group-title="浙江城市",杭州影视
+rtsp://115.233.41.137/PLTV/88888913/224/3221229142/52579609.smil
+#EXTINF:-1 tvg-id="杭州5青少高清" tvg-name="杭州5青少高清" tvg-logo="https://myepg.org/Logo/%E6%9D%AD%E5%B7%9E%E9%9D%92%E5%B0%91.png" group-title="浙江城市",杭州青少
+rtsp://115.233.41.137/PLTV/88888913/224/3221229217/57567111.smil
+#EXTINF:-1 tvg-id="绍兴新闻综合" tvg-name="绍兴新闻综合" tvg-logo="https://myepg.org/Logo/%E7%BB%8D%E5%85%B4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="浙江城市",绍兴新闻综合
+rtsp://115.233.41.137/PLTV/88888913/224/3221228982/10000100000000060000000004011299_0.smil
+#EXTINF:-1 tvg-id="宁波1新闻" tvg-name="宁波1新闻" tvg-logo="https://myepg.org/Logo/%E5%AE%81%E6%B3%A2%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="浙江城市",宁波新闻
+rtsp://115.233.41.137/PLTV/88888913/224/3221229199/10000100000000060000000005105223_0.smil
+#EXTINF:-1 tvg-id="宁波2经济" tvg-name="宁波2经济" tvg-logo="https://myepg.org/Logo/%E5%AE%81%E6%B3%A2%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="浙江城市",宁波经济
+rtsp://115.233.41.137/PLTV/88888913/224/3221229146/52584043.smil
+#EXTINF:-1 tvg-id="宁波3文体" tvg-name="宁波3文体" tvg-logo="https://myepg.org/Logo/%E5%AE%81%E6%B3%A2%E9%83%BD%E5%B8%82%E6%96%87%E4%BD%93.png" group-title="浙江城市",宁波文体
+rtsp://115.233.41.137/PLTV/88888913/224/3221229205/52584046.smil
+#EXTINF:-1 tvg-id="宁波4影视" tvg-name="宁波4影视" tvg-logo="https://myepg.org/Logo/%E5%AE%81%E6%B3%A2%E5%BD%B1%E8%A7%86%E5%89%A7.png" group-title="浙江城市",宁波影视
+rtsp://115.233.41.137/PLTV/88888913/224/3221229209/52584148.smil
+#EXTINF:-1 tvg-id="温州新闻综合" tvg-name="温州新闻综合" tvg-logo="https://myepg.org/Logo/%E6%B8%A9%E5%B7%9E%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="浙江城市",温州新闻综合
+rtsp://115.233.41.137/PLTV/88888913/224/3221228993/10000100000000060000000004199197_0.smil
+#EXTINF:-1 tvg-id="温州经济科技" tvg-name="温州经济科技" tvg-logo="https://myepg.org/Logo/%E6%B8%A9%E5%B7%9E%E7%BB%8F%E6%B5%8E%E7%A7%91%E6%8A%80.png" group-title="浙江城市",温州经济科技
+rtsp://115.233.41.137/PLTV/88888913/224/3221229476/147415727.smil
+#EXTINF:-1 tvg-id="温州都市生活" tvg-name="温州都市生活" tvg-logo="https://myepg.org/Logo/%E6%B8%A9%E5%B7%9E%E9%83%BD%E5%B8%82%E7%94%9F%E6%B4%BB.png" group-title="浙江城市",温州都市生活
+rtsp://115.233.41.137/PLTV/88888913/224/3221229479/147415924.smil
+#EXTINF:-1 tvg-id="金华新闻综合" tvg-name="金华新闻综合" tvg-logo="https://myepg.org/Logo/%E9%87%91%E5%8D%8E%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="浙江城市",金华新闻综合
+rtsp://115.233.41.137/PLTV/88888913/224/3221228987/10000100000000060000000004035009_0.smil
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://myepg.org/Logo/CGTN.png" group-title="国际资讯",CGTN
+rtsp://115.233.41.137/PLTV/88888913/224/3221228108/10000100000000060000000002707382_0.smil
+#EXTINF:-1 tvg-id="CGTN西班牙语" tvg-name="CGTN西班牙语" tvg-logo="https://myepg.org/Logo/CGTN%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AF%AD.png" group-title="国际资讯",CGTN 西班牙语
+rtsp://115.233.41.137/PLTV/88888913/224/3221229180/54864297.smil
+#EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" tvg-logo="https://myepg.org/Logo/CGTN%E6%B3%95%E8%AF%AD.png" group-title="国际资讯",CGTN 法语
+rtsp://115.233.41.137/PLTV/88888913/224/3221229271/54864338.smil
+#EXTINF:-1 tvg-id="CGTN阿拉伯语" tvg-name="CGTN阿拉伯语" tvg-logo="https://myepg.org/Logo/CGTN%E9%98%BF%E6%8B%89%E4%BC%AF%E8%AF%AD.png" group-title="国际资讯",CGTN 阿拉伯语
+rtsp://115.233.41.137/PLTV/88888913/224/3221229158/54864306.smil
+#EXTINF:-1 tvg-id="CGTN俄罗斯语" tvg-name="CGTN俄罗斯语" tvg-logo="https://myepg.org/Logo/CGTN%E4%BF%84%E7%BD%97%E6%96%AF%E8%AF%AD.png" group-title="国际资讯",CGTN 俄语
+rtsp://115.233.41.137/PLTV/88888913/224/3221229162/54864352.smil
+#EXTINF:-1 tvg-id="卡酷少儿高清" tvg-name="卡酷少儿高清" tvg-logo="https://myepg.org/Logo/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="少儿动漫",卡酷少儿
+rtsp://115.233.41.137/PLTV/88888913/224/3221229420/110036417.smil
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://myepg.org/Logo/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="少儿动漫",金鹰卡通
+rtsp://115.233.41.137/PLTV/88888913/224/3221229202/59229692.smil
+#EXTINF:-1 tvg-id="环球奇观" tvg-name="环球奇观" tvg-logo="https://myepg.org/Logo/%E7%8E%AF%E7%90%83%E5%A5%87%E8%A7%82.png" group-title="纪录科教",环球奇观
+rtsp://115.233.41.137/PLTV/88888913/224/3221229483/152252603.smil
+#EXTINF:-1 tvg-id="纪实科教高清" tvg-name="纪实科教高清" tvg-logo="https://myepg.org/Logo/%E7%BA%AA%E5%AE%9E%E7%A7%91%E6%95%99.png" group-title="纪录科教",纪实科教
+rtsp://115.233.41.137/PLTV/88888913/224/3221229419/110036300.smil
+#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://myepg.org/Logo/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93.png" group-title="体育特色",快乐垂钓
+rtsp://115.233.41.137/PLTV/88888913/224/3221229491/148775761.smil
+#EXTINF:-1 tvg-id="足球频道" tvg-name="足球频道" tvg-logo="https://myepg.org/Logo/%E8%B6%B3%E7%90%83%E9%A2%91%E9%81%93.png" group-title="体育特色",足球频道
+rtsp://115.233.41.137/PLTV/88888913/224/3221229500/152252632.smil
+#EXTINF:-1 tvg-id="江苏国际" tvg-name="江苏国际" tvg-logo="https://myepg.org/Logo/%E6%B1%9F%E8%8B%8F%E5%9B%BD%E9%99%85.png" group-title="其他",江苏国际
+rtsp://115.233.41.137/PLTV/88888913/224/3221229494/150343750.smil
